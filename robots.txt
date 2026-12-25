@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /api/
+# Replace YOUR-DOMAIN-HERE with the verified live store domain before submitting to Google.
+Sitemap: https://YOUR-DOMAIN-HERE/sitemap.xml

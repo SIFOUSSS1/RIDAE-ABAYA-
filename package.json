@@ -1,0 +1,13 @@
+{
+  "name": "ridae-abaya-store",
+  "version": "61.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check storefront-cart.js && node --check storefront-sync.js && node --check ridae-v13-luxe.js && node --check ridae-v31-features.js && node --check ridae-v32-repair.js && node --check ridae-delivery-58.js && node --check image-live-sync.js && node --check ridae-v35-customer-features.js && node --check ridae-v37-extras.js && node --check ridae-v38-customer-experience.js && node --check ridae-v39-experience.js && node --check ridae-v39-admin.js && node --check ridae-v42-admin.js && node --check ridae-v45-tracking.js && node --check ridae-v45-admin.js && node --check ridae-v46-features.js && node --check ridae-v52-motion.js && node --check ridae-v54-search.js && node --check ridae-v54-motion.js && node --check ridae-v55-home.js && node --check ridae-v56-home.js && node --check ridae-v61-experience.js"
+  },
+  "description": "RIDAE ABAYA V60 — secure public catalog and responsive luxury commerce",
+  "engines": {
+    "node": ">=18"
+  }
+}

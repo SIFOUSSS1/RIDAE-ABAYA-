@@ -1,0 +1,11 @@
+/* SOURCE: ridae-v39-premium.css */
+:root{--ridae-plum:#68445f;--ridae-plum-deep:#3d293b;--ridae-rose:#b58ba5;--ridae-ivory:#fbf8f4;--ridae-champagne:#c7a879}
+html{scroll-behavior:smooth}body{background-color:var(--ridae-ivory)}
+.product-card,.card-product,.product-grid-item,.collection-card,.shopify-section .banner__content{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.product-card:hover,.card-product:hover,.product-grid-item:hover,.collection-card:hover{transform:translateY(-5px);}
+button,.button,.btn,.shopify-payment-button__button{transition:transform .22s ease,box-shadow .22s ease,background-color .22s ease}
+button:hover,.button:hover,.btn:hover{transform:translateY(-2px)}
+img{content-visibility:auto}img[loading="lazy"]{background:#f1e9ef}
+:focus-visible{outline:2px solid var(--ridae-rose);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+

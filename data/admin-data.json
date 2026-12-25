@@ -1,0 +1,1583 @@
+{
+  "products": [
+    {
+      "name": "Abaya Yakout",
+      "slug": "abaya-yakout-my2670mg-my2670mr",
+      "price": 6500,
+      "costPrice": 0,
+      "stock": 19,
+      "category": "Abaya ",
+      "image": "/uploads/fd7fa30f-90a6-4494-855d-96a14c340e50.webp",
+      "description": "",
+      "seoTitle": "",
+      "seoDescription": "",
+      "seoKeywords": "",
+      "colors": [
+        "Noir",
+        "Vert grisé",
+        "Bleu nuit",
+        "Grenat",
+        "Blanc"
+      ],
+      "sizes": [],
+      "active": true,
+      "featured": false,
+      "images": [
+        "/uploads/9ff990bd-fe03-4ac5-baf6-db87c2b6671f.webp"
+      ],
+      "id": "e742de07-d6a3-454f-a043-579bf88859f5",
+      "createdAt": "2026-12-24T23:05:46.995Z"
+    },
+    {
+      "id": "5e27a340-e9c8-49f9-918b-eea4f58e9e16",
+      "slug": "ensemble-lamsa",
+      "name": "ENSEMBLE LAMSA",
+      "price": 6200,
+      "stock": 10,
+      "category": "ensemble",
+      "image": "/uploads/f5395348-cd5d-4a5b-b1bd-cc76dcb95a35.webp",
+      "description": "",
+      "colors": [
+        "Camel",
+        "Rose poudré",
+        "Marron",
+        "Gris",
+        "Black"
+      ],
+      "active": true,
+      "featured": false,
+      "source": "existing-storefront",
+      "costPrice": 0,
+      "seoTitle": "",
+      "seoDescription": "",
+      "seoKeywords": "",
+      "sizes": [],
+      "images": [
+        "/uploads/3d2441ac-ebe1-4f8d-93b8-64e79db70123.webp",
+        "/uploads/cfd89b35-705e-4dfe-994e-52c7bd401a94.webp",
+        "/uploads/9371ebb6-bb19-49b0-880a-d20ad969efc1.webp"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "1f4e4548-2f76-4353-bf35-6fd638516b69",
+      "customer": "KEBIR MEDJHOUDA",
+      "phone": "+33551313599",
+      "address": "AADL 1196 LOG BLOC 38 N 02 BIR EL DJIR ORAN",
+      "email": "aminebenabdesselem40@gmail.com",
+      "wilaya": "Alger",
+      "deliveryType": "home",
+      "deliveryLabel": "À domicile",
+      "items": [
+        {
+          "id": "e742de07-d6a3-454f-a043-579bf88859f5",
+          "name": "Abaya Yakout",
+          "price": 6500,
+          "costPrice": 0,
+          "quantity": 1,
+          "color": "Vert grisé",
+          "size": "",
+          "image": "/uploads/fd7fa30f-90a6-4494-855d-96a14c340e50.webp",
+          "variant": ""
+        }
+      ],
+      "subtotal": 6500,
+      "discount": 0,
+      "couponCode": "",
+      "giftCardCode": "",
+      "giftCardDiscount": 0,
+      "packaging": "Standard packaging",
+      "total": 7100,
+      "status": "Pending",
+      "paymentMethod": "Cash on Delivery",
+      "paymentStatus": "Pending — collect on delivery",
+      "shippingCost": 600,
+      "notes": "(yr",
+      "trackingConsent": true,
+      "eventId": "88cded02-6e86-4f38-b0ca-62d16911b74f",
+      "createdAt": "2026-12-25T20:49:26.993Z"
+    },
+    {
+      "id": "5f8ff0a7-304b-4f51-9900-a70c150fac7d",
+      "customer": "QA Test",
+      "phone": "0550000000",
+      "address": "Test address",
+      "email": "",
+      "wilaya": "Oran",
+      "deliveryType": "home",
+      "deliveryLabel": "À domicile",
+      "items": [
+        {
+          "id": "45820ae6-37b2-4e0b-8bfe-281367aaf8d6",
+          "name": "Robe sweet",
+          "price": 5000,
+          "costPrice": 0,
+          "quantity": 1,
+          "color": "Noir",
+          "size": "",
+          "image": "/cdn/shop/files/IMG_5999.jpg",
+          "variant": ""
+        }
+      ],
+      "subtotal": 5000,
+      "total": 5600,
+      "status": "Pending",
+      "shippingCost": 600,
+      "notes": "",
+      "createdAt": "2026-12-24T00:12:45.044Z"
+    }
+  ],
+  "coupons": [],
+  "messages": [],
+  "collections": [
+    {
+      "id": "c1bdc12a-bd80-410e-a831-e0ce41b6910c",
+      "name": "Hijeb",
+      "slug": "hijeb",
+      "description": "Découvrez notre sélection Hijeb.",
+      "image": "/cdn/shop/files/81E784E2-837F-4CFA-B713-91B46544DB80.jpg?crop=center&height=2400&v=1791556353&width=4000",
+      "sortOrder": 0,
+      "active": true
+    },
+    {
+      "id": "84dbb1d2-e72b-441f-8b82-01340549ec95",
+      "name": "Ensemble Noor",
+      "slug": "ensemble-noor",
+      "description": "Découvrez notre sélection Ensemble Noor.",
+      "image": "/cdn/shop/files/IMG_3265.jpg?crop=center&height=2400&v=1784508732&width=4000",
+      "sortOrder": 10,
+      "active": true
+    },
+    {
+      "id": "86b2269f-4e00-4a8a-8685-16c84847c1c3",
+      "name": "Burkini",
+      "slug": "burkini",
+      "description": "Découvrez notre sélection Burkini.",
+      "image": "/cdn/shop/files/4A516CED-93F5-4760-8C23-DBF6400429B5.jpg?crop=center&height=648&v=1792625238&width=1080",
+      "sortOrder": 20,
+      "active": true
+    },
+    {
+      "id": "33fa82a5-3d73-4acf-985f-4b690c0b89fe",
+      "name": "Foulard",
+      "slug": "foulard",
+      "description": "Découvrez notre sélection Foulard.",
+      "image": "/cdn/shop/collections/MG_3141_ce62993d-ab6d-4f69-a137-1e87b1d5a3a2.jpg?crop=center&height=2245&v=1781883905&width=3743",
+      "sortOrder": 30,
+      "active": true
+    },
+    {
+      "id": "af3ff74b-9185-471a-b1af-8c20671cf068",
+      "name": "Berkini",
+      "slug": "berkini",
+      "description": "Découvrez notre sélection Berkini.",
+      "image": "https://chic-de-noor.com/cdn/shop/collections/WhatsApp_Image_2026-05-11_at_14.08.57_1ba87830-b1be-41db-a748-8c13061258ad.jpg?crop=center&height=432&v=1779929088&width=720",
+      "sortOrder": 40,
+      "active": true
+    },
+    {
+      "id": "166388fb-b24a-41ab-8016-c1a130b6e273",
+      "name": "ENSEMBLE LAMSA",
+      "slug": "ensemble-lamsa",
+      "description": "Découvrez notre sélection ENSEMBLE LAMSA.",
+      "image": "https://chic-de-noor.com/cdn/shop/collections/2AE7306E-7F56-424A-A94A-287F37DD6F2A.jpg?crop=center&height=1315&v=1792845118&width=2193",
+      "sortOrder": 50,
+      "active": true,
+      "productIds": [
+        "5e27a340-e9c8-49f9-918b-eea4f58e9e16"
+      ]
+    }
+  ],
+  "pages": [],
+  "expenses": [],
+  "settings": {
+    "storeName": "RIDAE ABAYA",
+    "currency": "DZD",
+    "announcement": "",
+    "storeStatus": "open",
+    "advanced": {
+      "enable3D": true,
+      "loadingScreen": true,
+      "orderNotifications": true,
+      "automaticCollections": true
+    },
+    "theme": {
+      "accent": "#b78a9c",
+      "background": "#ffffff",
+      "text": "#242124",
+      "button": "#242124"
+    },
+    "shipping": {
+      "enabled": true,
+      "defaultFee": 600,
+      "fees": {},
+      "disabled": []
+    },
+    "social": {
+      "facebook": "https://www.facebook.com/share/1CjJozG8g4/?mibextid=wwXIfr",
+      "tiktok": "https://www.tiktok.com/@ridaeabaya?_r=1&_t=ZS-9CTDAic7zMH",
+      "instagram": "https://www.instagram.com/ridae.abaya?evlk=M3hlM3Y4ZXYxNW5y",
+      "whatsapp": "0774920196",
+      "whatsappInternational": "213774920196"
+    },
+    "imageReplacements": {
+      "/cdn/shop/files/IMG_5397.jpg": "https://cdn.discordapp.com/attachments/1485395525816549468/1585783683648987136/9EB9870F-D3B5-47A6-A0AB-A4998EA9ED2C.png?ex=6b2eeba4&is=6b2d9a24&hm=c2859d0d928bda5f027579f3abf82c2a4a16b250631b515862753009a8f11d50&",
+      "//chic-de-noor.com/cdn/shop/files/IMG_8385_cfe57abb-a589-4df2-8d7d-d2a89fabf192.jpg": "https://cdn.discordapp.com/attachments/1485395525816549468/1585788194052378634/IMG_4994.jpg?ex=6b2eefd7&is=6b2d9e57&hm=18091737e04a0cae175ec12c3813bf655dba46847b03e8b618f94d48255cd181&",
+      "/cdn/shop/files/B2908BB6-78C9-4BF0-AA87-D58660BCC0B3.jpg": "https://cdn.discordapp.com/attachments/1485395525816549468/1585788192882434168/IMG_4996.jpg?ex=6b2eefd7&is=6b2d9e57&hm=4530f363d13229dcba25b9bafa06d96e73d976ca009e5db217277a223864a080&",
+      "/cdn/shop/files/IMG_5999.jpg": "https://cdn.discordapp.com/attachments/1485395525816549468/1585306940261535974/IMG_4956.jpg?ex=6b2e8124&is=6b2d2fa4&hm=7bd8d6713ef3d60044a5a9198a5c5162c7be69846e07648ac0b9216634909287&",
+      "//chic-de-noor.com/cdn/shop/files/IMG_1764.jpg": "/uploads/3c3de912-25c1-48f3-a524-024af4b124dc.webp"
+    },
+    "hiddenImages": [
+      "/cdn/shop/files/2675D91E-4B7D-4086-8980-559C7D4254A0.jpg"
+    ]
+  },
+  "activity": [
+    {
+      "id": "1bcab69f-bd87-45ac-ba5e-bf5f7188313e",
+      "action": "New COD customer order",
+      "detail": "KEBIR MEDJHOUDA · 7100 DZD",
+      "at": "2026-12-25T20:49:26.996Z"
+    },
+    {
+      "id": "f38b147d-c017-44b9-aec6-f1a464ef65b8",
+      "action": "Deleted products",
+      "detail": "V52 integration item",
+      "at": "2026-12-25T16:41:46.119Z"
+    },
+    {
+      "id": "b884f59c-3656-4f65-b5b4-f9b1b63068de",
+      "action": "Created products",
+      "detail": "V52 integration item",
+      "at": "2026-12-25T16:41:46.111Z"
+    },
+    {
+      "id": "25bc6e95-3152-418f-8d3c-72d08bbf7070",
+      "action": "Uploaded image",
+      "detail": "fe341b8c-d585-4663-bced-9a20f5ae99a0.png",
+      "at": "2026-12-25T16:41:46.102Z"
+    },
+    {
+      "id": "475e4e21-b8f9-441b-beef-391182321377",
+      "action": "Replaced media image",
+      "detail": "//chic-de-noor.com/cdn/shop/files/IMG_1764.jpg → /uploads/3c3de912-25c1-48f3-a524-024af4b124dc.webp · 0 product(s), 0 collection(s)",
+      "at": "2026-12-25T15:46:26.727Z"
+    },
+    {
+      "id": "67dcbfda-fad7-4a85-874d-48e4256e71f6",
+      "action": "Uploaded image",
+      "detail": "3c3de912-25c1-48f3-a524-024af4b124dc.webp",
+      "at": "2026-12-25T15:46:26.638Z"
+    },
+    {
+      "id": "b2de663d-d623-4200-bb66-cb4946bbe9e5",
+      "action": "Updated store settings",
+      "detail": "",
+      "at": "2026-12-24T23:07:27.784Z"
+    },
+    {
+      "id": "79e25d47-4d92-4a8d-843f-4563f8e81f4e",
+      "action": "Created products",
+      "detail": "Abaya Yakout",
+      "at": "2026-12-24T23:05:46.995Z"
+    },
+    {
+      "id": "bcb5fa6c-c2a2-4669-8674-aa2be14577ca",
+      "action": "Uploaded image",
+      "detail": "9ff990bd-fe03-4ac5-baf6-db87c2b6671f.webp",
+      "at": "2026-12-24T23:05:07.623Z"
+    },
+    {
+      "id": "8f053aef-4990-45f1-b3ef-2a8519974d33",
+      "action": "Uploaded image",
+      "detail": "fd7fa30f-90a6-4494-855d-96a14c340e50.webp",
+      "at": "2026-12-24T23:05:05.057Z"
+    },
+    {
+      "id": "f37de0f3-5423-4c6a-b6ca-3b5297b71b0e",
+      "action": "Updated store settings",
+      "detail": "",
+      "at": "2026-12-24T23:03:17.122Z"
+    },
+    {
+      "id": "a0ee37be-f9f2-4565-8473-e0fd0adb1650",
+      "action": "Deleted products",
+      "detail": "ENSEMBLE MIRAL",
+      "at": "2026-12-24T23:02:51.538Z"
+    },
+    {
+      "id": "53128929-0e7e-4591-aae2-88d406fcce27",
+      "action": "Deleted products",
+      "detail": "VEST ABAYA JEAN",
+      "at": "2026-12-24T23:02:50.045Z"
+    },
+    {
+      "id": "796501aa-b217-4b05-bbca-8f9bc84f3783",
+      "action": "Deleted products",
+      "detail": "ENSEMBLE AÏCHA",
+      "at": "2026-12-24T23:02:48.546Z"
+    },
+    {
+      "id": "f4726282-3c93-4611-a29e-65ae3c3bda11",
+      "action": "Deleted products",
+      "detail": "Abaya el naaim",
+      "at": "2026-12-24T23:02:46.890Z"
+    },
+    {
+      "id": "432b57cb-3565-46bc-af6e-28702296e372",
+      "action": "Deleted products",
+      "detail": "FOULARD RIDAE ABAYA SPH",
+      "at": "2026-12-24T23:02:44.785Z"
+    },
+    {
+      "id": "241abd2f-af0f-4d06-ad9c-d394a3a4c265",
+      "action": "Deleted products",
+      "detail": "Hijeb JIHAN",
+      "at": "2026-12-24T23:02:43.098Z"
+    },
+    {
+      "id": "243911f2-61f2-42ac-9a76-0f09b42dbc44",
+      "action": "Deleted products",
+      "detail": "Abaya arrieur",
+      "at": "2026-12-24T23:02:40.681Z"
+    },
+    {
+      "id": "c4f2340e-d258-4dc4-92cd-22ad738ca270",
+      "action": "Deleted products",
+      "detail": "Manteau cachemire",
+      "at": "2026-12-24T23:02:38.864Z"
+    },
+    {
+      "id": "01b59c19-652a-4b9d-a659-b2d91a3a4ee3",
+      "action": "Deleted products",
+      "detail": "Abaya cape",
+      "at": "2026-12-24T23:02:36.599Z"
+    },
+    {
+      "id": "0e2058d5-4417-4709-aba2-259ebe717e81",
+      "action": "Deleted products",
+      "detail": "Ensemble SOFIA",
+      "at": "2026-12-24T23:02:34.680Z"
+    },
+    {
+      "id": "7b4352d1-55eb-415d-a387-eb9dc103b6e1",
+      "action": "Deleted products",
+      "detail": "Robe sweet",
+      "at": "2026-12-24T23:02:32.740Z"
+    },
+    {
+      "id": "a0977d45-787a-4f7c-aee3-2ae10c00f9c7",
+      "action": "Deleted products",
+      "detail": "V32 TEST PRODUCT",
+      "at": "2026-12-24T23:02:30.740Z"
+    },
+    {
+      "id": "44966ccc-4d00-4d18-930c-a9bcb27bb10c",
+      "action": "Updated products",
+      "detail": "ENSEMBLE LAMSA",
+      "at": "2026-12-24T22:53:20.366Z"
+    },
+    {
+      "id": "8c1dae9b-711f-4470-83f7-1a90e4f1c0ce",
+      "action": "Updated products",
+      "detail": "SPORT WEAR NINJA",
+      "at": "2026-12-24T22:48:41.089Z"
+    },
+    {
+      "id": "c8ec38cf-6510-417f-a312-7f8381228d0a",
+      "action": "Uploaded image",
+      "detail": "f5395348-cd5d-4a5b-b1bd-cc76dcb95a35.webp",
+      "at": "2026-12-24T22:48:04.152Z"
+    },
+    {
+      "id": "08fa155e-bba9-4393-aba7-8f16ac54b746",
+      "action": "Uploaded image",
+      "detail": "0a9b5251-f4a5-43c3-9461-08bd35aea5ea.webp",
+      "at": "2026-12-24T22:48:01.931Z"
+    },
+    {
+      "id": "a74d76d3-1fc0-4df9-9ef5-6e4feeaee92d",
+      "action": "Uploaded image",
+      "detail": "9371ebb6-bb19-49b0-880a-d20ad969efc1.webp",
+      "at": "2026-12-24T22:47:59.594Z"
+    },
+    {
+      "id": "e56ea02a-c30e-4fac-ad95-3dab3e3ec436",
+      "action": "Uploaded image",
+      "detail": "cfd89b35-705e-4dfe-994e-52c7bd401a94.webp",
+      "at": "2026-12-24T22:47:57.066Z"
+    },
+    {
+      "id": "fdd9181a-28b7-45d7-9df3-5980f8ddf0af",
+      "action": "Uploaded image",
+      "detail": "3d2441ac-ebe1-4f8d-93b8-64e79db70123.webp",
+      "at": "2026-12-24T22:47:55.460Z"
+    },
+    {
+      "id": "46356ca0-38e8-4dba-8ad4-3775108252ac",
+      "action": "Updated store settings",
+      "detail": "",
+      "at": "2026-12-24T22:45:11.911Z"
+    },
+    {
+      "id": "43d2de4d-5ca5-442f-879a-b271261c779a",
+      "action": "Updated store settings",
+      "detail": "",
+      "at": "2026-12-24T22:44:53.011Z"
+    },
+    {
+      "id": "a3004c88-313c-4b25-9398-02bff339c509",
+      "action": "Updated store settings",
+      "detail": "",
+      "at": "2026-12-24T22:44:34.937Z"
+    },
+    {
+      "id": "55030c03-beef-477c-9853-bcf9f2fcea1e",
+      "action": "Updated store settings",
+      "detail": "",
+      "at": "2026-12-24T22:44:03.245Z"
+    },
+    {
+      "id": "89ddc9ad-4cde-4b1a-b2de-e8ed6afb166c",
+      "action": "Updated store settings",
+      "detail": "",
+      "at": "2026-12-24T22:18:11.695Z"
+    },
+    {
+      "id": "2a8e0a89-3e9c-41b9-bb3f-5904ad9feba4",
+      "action": "New customer order",
+      "detail": "QA Test · 5600 DZD",
+      "at": "2026-12-24T00:12:45.044Z"
+    },
+    {
+      "id": "a67cc9d7-e2f1-4566-91a7-40ee6c5d3a6f",
+      "action": "Created products",
+      "detail": "V32 TEST PRODUCT",
+      "at": "2026-12-24T00:12:44.171Z"
+    },
+    {
+      "id": "05e02f2f-8691-48d4-879e-1d4a0ad3ee01",
+      "action": "Deleted products",
+      "detail": "V17 Page Test",
+      "at": "2026-12-23T14:22:10.897Z"
+    },
+    {
+      "id": "98155cfd-a7fa-49d8-af81-5fc5b7b023a7",
+      "action": "Created products",
+      "detail": "V17 Page Test",
+      "at": "2026-12-23T14:22:10.857Z"
+    },
+    {
+      "id": "27948b6a-0258-43c0-b7b9-9aa9f6c583a7",
+      "action": "Deleted products",
+      "detail": "TEST RIDAE V17",
+      "at": "2026-12-23T14:19:57.530Z"
+    },
+    {
+      "id": "f650b809-dc11-4052-8e24-f317427ff4a6",
+      "action": "Deleted orders",
+      "detail": "Test Client",
+      "at": "2026-12-23T14:19:57.527Z"
+    },
+    {
+      "id": "c4f621a2-6f72-4493-9e5a-fa674a434270",
+      "action": "New customer order",
+      "detail": "Test Client · 2918 DZD",
+      "at": "2026-12-23T14:19:57.521Z"
+    },
+    {
+      "id": "a796492b-85d1-43ee-acb4-d22d1ef8b33b",
+      "action": "Created products",
+      "detail": "TEST RIDAE V17",
+      "at": "2026-12-23T14:19:57.511Z"
+    },
+    {
+      "id": "05193791-132c-40a6-9d68-da6ab77c4e80",
+      "action": "Deleted products",
+      "detail": "TEST TEMP",
+      "at": "2026-12-23T10:55:06.155Z"
+    },
+    {
+      "id": "7a5fece9-ca76-4aea-9916-bf26972dd08e",
+      "action": "Created products",
+      "detail": "TEST TEMP",
+      "at": "2026-12-23T10:55:06.153Z"
+    },
+    {
+      "id": "051ba914-68b3-4ac9-84a7-42a7d0cae32b",
+      "action": "Imported catalogue",
+      "detail": "12 existing storefront products imported",
+      "at": "2026-12-22T15:24:00.000Z"
+    }
+  ],
+  "analytics": [
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T20:57:12.157Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T20:57:11.684Z"
+    },
+    {
+      "event": "purchase",
+      "path": "/cart",
+      "title": "Your Shopping Cart – RDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T20:49:27.009Z"
+    },
+    {
+      "event": "initiate_checkout",
+      "path": "/cart",
+      "title": "Your Shopping Cart – RDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T20:49:14.475Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/cart",
+      "title": "Your Shopping Cart – RDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T20:49:13.069Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/cart",
+      "title": "Your Shopping Cart – RDAE ABAYA",
+      "referrer": "http://localhost:3001/products/abaya-yakout-my2670mg-my2670mr",
+      "at": "2026-12-25T20:49:12.880Z"
+    },
+    {
+      "event": "add_to_cart",
+      "path": "/products/abaya-yakout-my2670mg-my2670mr",
+      "title": "Abaya Yakout · RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T20:49:12.669Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T20:49:02.977Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T20:49:02.445Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/untitled-15-dec-at-23-00",
+      "title": "Robe sweet – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:46:42.617Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/untitled-15-dec-at-23-00",
+      "title": "Robe sweet – RIDAE ABAYA",
+      "referrer": "http://localhost:3001/",
+      "at": "2026-12-25T15:46:42.163Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/ENSEMBLE%20LAMSA",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:45:49.694Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/ENSEMBLE%20LAMSA",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "http://localhost:3001/",
+      "at": "2026-12-25T15:45:48.991Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:45:41.495Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:45:40.550Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:42:50.477Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "http://localhost:3001/",
+      "at": "2026-12-25T15:42:49.769Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:40:25.387Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "http://localhost:3001/",
+      "at": "2026-12-25T15:40:24.640Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:40:08.670Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "http://localhost:3001/",
+      "at": "2026-12-25T15:40:07.922Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:39:59.823Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:39:59.085Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:39:57.560Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "http://localhost:3001/",
+      "at": "2026-12-25T15:39:56.755Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:39:50.242Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "http://localhost:3001/",
+      "at": "2026-12-25T15:39:49.501Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:39:47.040Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:39:46.266Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:38:21.539Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T15:38:20.773Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T14:54:16.733Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-25T14:54:15.770Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/untitled-15-dec-at-23-00",
+      "title": "Robe sweet – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T23:07:41.778Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/untitled-15-dec-at-23-00",
+      "title": "Robe sweet – RIDAE ABAYA",
+      "referrer": "http://localhost:3001/",
+      "at": "2026-12-24T23:07:41.390Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/cart",
+      "title": "Your Shopping Cart – RDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T23:06:13.844Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/cart",
+      "title": "Your Shopping Cart – RDAE ABAYA",
+      "referrer": "http://localhost:3001/products/abaya-yakout-my2670mg-my2670mr",
+      "at": "2026-12-24T23:06:13.647Z"
+    },
+    {
+      "event": "add_to_cart",
+      "path": "/products/abaya-yakout-my2670mg-my2670mr",
+      "title": "Abaya Yakout · RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T23:06:13.424Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T23:05:52.500Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T23:05:51.658Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/collections/sport-wear",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:56:53.938Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/collections/sport-wear",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "http://localhost:3001/",
+      "at": "2026-12-24T22:56:53.090Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:56:38.779Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:56:37.069Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:53:44.259Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "http://localhost:3001/",
+      "at": "2026-12-24T22:53:42.474Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:53:35.951Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:53:34.493Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:52:32.116Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:52:30.638Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:52:25.266Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:52:23.634Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:52:20.615Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:52:18.810Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:52:13.600Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:52:12.020Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:52:05.900Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:52:04.470Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:51:59.063Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:51:57.349Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:51:50.392Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:51:48.785Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:51:40.626Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:51:38.851Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:51:08.591Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:51:07.022Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:50:42.483Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:50:40.804Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:49:24.393Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:49:22.597Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:49:03.306Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/sport-wear-ninja",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "http://localhost:3001/",
+      "at": "2026-12-24T22:49:01.464Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:48:57.134Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:48:55.792Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:48:49.251Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:48:47.694Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:44:43.029Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:44:41.409Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/untitled-15-dec-at-23-00",
+      "title": "Robe sweet – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:43:19.258Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/untitled-15-dec-at-23-00",
+      "title": "Robe sweet – RIDAE ABAYA",
+      "referrer": "http://localhost:3001/",
+      "at": "2026-12-24T22:43:18.902Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:42:56.144Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:42:54.415Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:34:03.200Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:34:01.180Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hjab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:33:26.454Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hjab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:33:24.801Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:32:00.609Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:31:58.747Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:31:16.400Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:31:14.919Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:29:52.882Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:29:51.488Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:28:52.834Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:28:51.059Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:28:11.941Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:28:10.497Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:27:19.630Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:27:17.972Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:27:00.778Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:26:59.323Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:25:59.741Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:25:58.348Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:22:36.472Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:22:34.482Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:21:44.350Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:21:42.660Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:21:24.428Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:21:22.853Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:21:15.881Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:21:14.253Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:21:06.689Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:21:05.028Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:21:00.074Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:20:58.422Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:20:46.374Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:20:44.722Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:20:36.562Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:20:34.935Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:18:35.289Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:18:33.635Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:13:09.483Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:13:07.954Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:12:38.394Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:12:36.630Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:11:43.544Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:11:42.194Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:11:31.164Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:11:29.743Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:10:36.194Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:10:34.827Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:08:06.888Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:08:05.403Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "idae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:07:46.981Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "idae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:07:45.286Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:07:08.827Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:07:07.395Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:06:42.732Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:06:41.268Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:06:17.297Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:06:15.811Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:05:24.487Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:05:23.014Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:04:55.803Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:04:54.173Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/untitled-15-dec-at-23-00",
+      "title": "Robe sweet – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:01:49.988Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/products/untitled-15-dec-at-23-00",
+      "title": "Robe sweet – RIDAE ABAYA",
+      "referrer": "http://localhost:3001/",
+      "at": "2026-12-24T22:01:49.523Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:00:44.945Z"
+    },
+    {
+      "event": "page_view",
+      "path": "/",
+      "title": "Ridae Abaya | Mode Féminine Algérienne – Hijab, Abaya & Accessoires – RIDAE ABAYA",
+      "referrer": "",
+      "at": "2026-12-24T22:00:43.248Z"
+    }
+  ],
+  "notifyRequests": [],
+  "giftCards": [],
+  "referralCodes": [],
+  "referralUses": [],
+  "reviews": [],
+  "questions": [],
+  "complaints": [],
+  "customerFeedback": [],
+  "returns": [],
+  "bundles": [],
+  "newsletters": [],
+  "campaigns": [],
+  "abandonedCarts": [
+    {
+      "id": "9e413b8f-5847-498f-95f6-f7378dd961c1",
+      "key": "aminebenabdesselem40@gmail.com",
+      "createdAt": "2026-12-25T20:49:22.688Z",
+      "recovered": false,
+      "phone": "",
+      "email": "aminebenabdesselem40@gmail.com",
+      "items": [
+        {
+          "id": "e742de07-d6a3-454f-a043-579bf88859f5",
+          "name": "Abaya Yakout",
+          "quantity": 1,
+          "price": 6500
+        }
+      ],
+      "value": 6500,
+      "updatedAt": "2026-12-25T20:49:24.488Z"
+    }
+  ]
+}

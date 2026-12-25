@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "RIDAE ABAYA — Modest Luxury",
+  "short_name": "RIDAE ABAYA",
+  "description": "Découvrez les collections RIDAE ABAYA.",
+  "lang": "fr-DZ",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fbf8f2",
+  "theme_color": "#6d2f42",
+  "icons": [
+    {"src": "/ridae-v61-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
